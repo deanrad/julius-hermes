@@ -330,7 +330,7 @@
     "view_count": 0
   },
   "git-snapshot-backups": {
-    "archived_at": null,
+    "archived_at": "2026-12-04T04:11:50.965611+00:00",
     "created_at": "2026-09-02T18:13:49.288662+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-09-02T18:13:49.307277+00:00",
@@ -340,7 +340,7 @@
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 0,
     "view_count": 0
   },
@@ -390,7 +390,7 @@
     "view_count": 0
   },
   "hermes-agent": {
-    "archived_at": null,
+    "archived_at": "2026-12-04T04:11:51.031686+00:00",
     "created_at": "2026-09-02T18:07:24.070785+00:00",
     "created_by": null,
     "last_patched_at": null,
@@ -400,12 +400,12 @@
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 4,
     "view_count": 4
   },
   "hermes-agent-skill-authoring": {
-    "archived_at": null,
+    "archived_at": "2026-12-04T04:11:51.097452+00:00",
     "created_at": "2026-09-02T18:12:41.535125+00:00",
     "created_by": null,
     "last_patched_at": null,
@@ -415,7 +415,7 @@
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 1,
     "view_count": 1
   },
@@ -450,7 +450,7 @@
     "view_count": 0
   },
   "imessage": {
-    "archived_at": null,
+    "archived_at": "2026-12-04T04:11:51.155662+00:00",
     "created_at": "2026-09-02T18:40:52.769913+00:00",
     "created_by": null,
     "last_patched_at": null,
@@ -460,7 +460,7 @@
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 1,
     "view_count": 1
   },
