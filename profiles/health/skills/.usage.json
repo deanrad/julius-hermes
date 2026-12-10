@@ -330,7 +330,7 @@
     "view_count": 0
   },
   "git-snapshot-backups": {
-    "archived_at": null,
+    "archived_at": "2026-12-10T04:06:06.691990+00:00",
     "created_at": "2026-09-02T18:13:49.288662+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-09-02T18:13:49.307277+00:00",
@@ -340,7 +340,7 @@
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 2,
     "view_count": 2
   },
@@ -400,7 +400,7 @@
     "patch_count": 5,
     "patch_generation": 5,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 6,
     "view_count": 6
   },
@@ -420,7 +420,7 @@
     "view_count": 6
   },
   "hermes-agent-skill-authoring": {
-    "archived_at": null,
+    "archived_at": "2026-12-10T04:06:06.792904+00:00",
     "created_at": "2026-09-02T18:12:41.535125+00:00",
     "created_by": null,
     "last_patched_at": null,
@@ -430,7 +430,7 @@
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 2,
     "view_count": 2
   },
@@ -555,7 +555,7 @@
     "view_count": 0
   },
   "messaging-gateway-configuration": {
-    "archived_at": null,
+    "archived_at": "2026-12-10T04:06:06.868063+00:00",
     "created_at": "2026-09-09T02:30:32.086436+00:00",
     "created_by": "agent",
     "last_patched_at": null,
@@ -565,7 +565,7 @@
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 1,
     "view_count": 1
   },
