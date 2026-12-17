@@ -1,9 +1,9 @@
 {
-  "last_report_path": "/Users/deanradcliffe/.hermes/profiles/health/logs/curator/20261210-040606",
-  "last_run_at": "2026-12-10T04:06:06.287642+00:00",
-  "last_run_duration_seconds": 0.626856,
-  "last_run_summary": "auto: 1 marked stale, 3 archived; llm: skipped (consolidation off)",
+  "last_report_path": "/Users/deanradcliffe/.hermes/profiles/health/logs/curator/20261217-040751",
+  "last_run_at": "2026-12-17T04:07:51.976835+00:00",
+  "last_run_duration_seconds": 3.886572,
+  "last_run_summary": "auto: 56 archived; llm: skipped (consolidation off)",
   "last_run_summary_shown_at": null,
   "paused": false,
-  "run_count": 13
+  "run_count": 14
 }
